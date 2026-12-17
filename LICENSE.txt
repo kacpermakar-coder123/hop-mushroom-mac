@@ -1,0 +1,10 @@
+HOP MUSHROOM
+Wlasciciel: Command Prompt Games
+Wersja: 1.0 - projekt w trakcie tworzenia
+Minimalny wiek: 4+
+
+Gra jest przeznaczona do uzytku na komputerach Windows.
+Aplikacja nie wymaga logowania, nie zbiera danych osobowych,
+nie zawiera reklam ani zakupow. Postep jest zapisywany lokalnie na komputerze.
+
+Wszelkie prawa do oryginalnych elementow projektu zastrzezone.
